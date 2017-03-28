@@ -1,7 +1,7 @@
 # Minimum Requis
-* - une base de donnée MySQL de préférence
-* - Apache 2 avec PHP 5 installer
-* - Serveur En Linux
+* une base de donnée MySQL de préférence
+* Apache 2 avec PHP 5 installer
+* Serveur En Linux
 
 # Installation
 
