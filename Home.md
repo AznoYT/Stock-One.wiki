@@ -1,1 +1,1 @@
-Welcome to the Stock-One wiki!
+Bienvenue sur notre wiki
